@@ -1,1 +1,1 @@
-Welcome to the xpl-wiki wiki!
+Welcome to the xpl wiki!
