@@ -1,4 +1,4 @@
-# Welcome to the xpl wiki!
+# Welcome to the XPL Wiki!
 
 ## Research
 * NGT System
