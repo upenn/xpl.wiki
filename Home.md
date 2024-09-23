@@ -22,9 +22,9 @@
 >* 4D Tomosynthesis
 >* Contrast-enhanced imaging
 * Virtual Clinical Trials
->* OpenVCT
->* Phantoms
->* 3D Printing
+   * OpenVCT
+   * Phantoms
+   * 3D Printing
 * Radiomics and AI
 >* Breast Density
 >* Breast Cancer Risk
