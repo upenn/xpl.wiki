@@ -1,4 +1,9 @@
-# Welcome to the XPL Wiki!
+# XPL Wiki
+
+1. Welcome to the XPL Wiki
+1. Using Lab Computers
+1. Introduction to X-ray Physics
+1. Using the NGT system
 
 ## Research
 * NGT System
