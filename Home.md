@@ -4,6 +4,11 @@
 1. Using Lab Computers
 1. Introduction to X-ray Physics
 1. Using the NGT system
+1. CVs, Biosketches, and FEDS
+1. Writing Grants
+1. Poster and Presentations
+1. Writing Manuscripts
+
 
 ## Research
 * NGT System
