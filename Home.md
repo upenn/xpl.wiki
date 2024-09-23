@@ -15,7 +15,7 @@ The laboratory, located in the John Morgan Building, is well equipped to perform
 
 [Peer-Reviewed](https://github.com/upenn/xpl-wiki/wiki/papers)
 
-[Conference Papapers](https://github.com/upenn/xpl-wiki/wiki/conferencepapers)
+[Conference Papers](https://github.com/upenn/xpl-wiki/wiki/conferencepapers)
 
 ## Lab Presentations
 
