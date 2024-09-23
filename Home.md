@@ -5,6 +5,7 @@
 1. Introduction to X-ray Physics
 1. Important Papers to Read
 1. The NGT System
+![](Picture1.png)
    1. Overview
    1. Using the NGT system
    1. Design Documents
