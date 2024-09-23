@@ -19,7 +19,7 @@
 * BE 483/583: Biomedical Imaging
 
 ## Other
-* XPL Lab Policies and Procedures
+* [XPL Policies and Procedures](https://github.com/upenn/xpl/wiki/XPL_PandP)
 * Staff list
 >* Contact Info
 >* Birthday Calendar
