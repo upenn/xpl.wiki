@@ -11,6 +11,6 @@ Today, the central focus of the XPL is the development of advanced methods for b
 
 The laboratory, located in the John Morgan Building, is well equipped to perform fundamental x-ray system development, radiation dosimetry, phantom development, radiographic clinical trial support, and psychophysical observer studies.
 
-## 1. Lab Papers
+1. ## Lab Papers
 ## 1. Lab Presentations
 ## 1. Lab Software
