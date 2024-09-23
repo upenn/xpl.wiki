@@ -3,7 +3,7 @@
 ## Telegram
 The lab uses Telegram to communicate with each other.  All lab members must have an account on [Telegram](http://telegram.org/).
 
-##Email
+## Email
 ### HUP Account
 ### SEAS Account
 ### UofP Account
