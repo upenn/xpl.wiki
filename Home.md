@@ -2,7 +2,7 @@
 
 ## Research
 * NGT System
-** System Design
+>* System Design
 ** Scatter 
 ** 4D Tomosynthesis
 ** Contrast-enhanced imaging
