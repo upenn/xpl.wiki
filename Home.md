@@ -5,7 +5,7 @@
 1. Introduction to X-ray Physics
 1. Important Papers to Read
 1. The NGT System
-[![Picture here](https://github.com/upenn/xpl-wiki/blob/e02a2ada4d5062ca84a947fe11db9c035156e6b3/Picture1.png)]
+[![](https://github.com/upenn/xpl-wiki/blob/e02a2ada4d5062ca84a947fe11db9c035156e6b3/Picture1.png)]
    1. Overview
    1. Using the NGT system
    1. Design Documents
