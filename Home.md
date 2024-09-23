@@ -20,6 +20,6 @@
 
 ## Other
 * [XPL Policies and Procedures](https://github.com/upenn/xpl/wiki/XPL_PandP)
-* Staff list
+* Students and Staff
 >* Contact Info
 >* Birthday Calendar
