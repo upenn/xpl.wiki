@@ -8,8 +8,12 @@ The lab uses Telegram to communicate with each other.  All lab members must have
 ### SEAS Account
 ### UofP Account
 
+## Computer Accounts
 ### PSOM Accounts
 
-## Box
+## Computer Tools
+### Teams
+### Zoom
+### BOX
 
   
