@@ -1,7 +1,7 @@
 # XPL Policies and Procedures
 
 ## Telegram
-The lab uses Telegram to communicate with each other.  All lab members must have an account on [Telegram](http://telegram.com/).
+The lab uses Telegram to communicate with each other.  All lab members must have an account on [Telegram](http://telegram.org/).
 
 ##Email
 ### HUP Account
