@@ -3,7 +3,7 @@
 ## Research
 * NGT System
 >* System Design
-** Scatter 
+>* Scatter 
 ** 4D Tomosynthesis
 ** Contrast-enhanced imaging
 * Virtual Clinical Trials
