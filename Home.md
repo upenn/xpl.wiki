@@ -3,7 +3,12 @@
 1. Welcome to the XPL Wiki
 1. Using Lab Computers
 1. Introduction to X-ray Physics
-1. Using the NGT system
+1. Important Papers to Read
+1. The NGT System
+1.1 Overview
+1.1 Using the NGT system
+1.1 Design Documents
+1.1 etc
 1. CVs, Biosketches, and FEDS
 1. Writing Grants
 1. Poster and Presentations
