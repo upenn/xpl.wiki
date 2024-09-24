@@ -20,3 +20,4 @@ The laboratory, located in the John Morgan Building, is well equipped to perform
 ## Lab Presentations
 
 ## Lab Software
+[LFE Software](https://github.com/upenn/xpl-LFE)
