@@ -33,11 +33,12 @@
 
 ### MSc
 * Scott Cupp
+* Clarissa Love (nee Freeman)
+* Alice Chang
+* Sebastian Dionisio
 * David Martin
 * Priyash Singh
-* Sebastian Dionisio
-* Alice Chang
-* Clarissa Love (nee Freeman)
+* Alex Morrow
 
 ## Undergraduate Students
 
