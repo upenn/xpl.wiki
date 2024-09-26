@@ -13,9 +13,9 @@ The laboratory, located in the John Morgan Building, is well equipped to perform
 
 ## Lab Personnel
 
-[Current Personnel](https://github.com/upenn/xpl/wiki/current)
+[Current Personnel](https://github.com/upenn/xpl/wiki/personnel)
 
-[Past Personnel](https://github.com/upenn/xpl/wiki/past)
+[XPL Alumni](https://github.com/upenn/xpl/wiki/alumni)
 
 ## Lab Papers
 
