@@ -5,6 +5,11 @@
 * Andrew Maidment
 * Raymond Acciavatti
 * Bruno Barufaldi
+* Nyasha Maforo
+
+## Residents
+* Kyle Williams
+* Alex Morrow
 
 ## Graduate Students
 
