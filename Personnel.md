@@ -2,7 +2,7 @@
 
 ## Faculty
 
-* Andrew Maidment
+* [Andrew Maidment](https://github.com/upenn/xpl/wiki/people/maidment)
 * Raymond Acciavatti
 * Bruno Barufaldi
 * Nyasha Maforo
