@@ -2,10 +2,10 @@
 
 ## Faculty
 
-* [Andrew Maidment](https://github.com/upenn/xpl/wiki/people-maidment)
-* Raymond Acciavatti
-* Bruno Barufaldi
-* Nyasha Maforo
+### [Andrew Maidment](https://github.com/upenn/xpl/wiki/people-maidment)
+### Raymond Acciavatti
+### Bruno Barufaldi
+### Nyasha Maforo
 
 ## Residents
 * Kyle Williams
